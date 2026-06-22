@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz Immunologie & Infection</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Révisions</p>
+      <h1>Quiz Immunologie & Infection</h1>
+      <p class="subtitle">Choisis tes réponses, vérifie le corrigé, puis révise les questions ratées.</p>
+    </div>
+    <div class="scoreBox">
+      <span id="progressText">0 / 0 répondues</span>
+      <strong id="scoreText">Score : —</strong>
+    </div>
+  </header>
+
+  <main>
+    <section class="toolbar" aria-label="Filtres">
+      <label>
+        Section
+        <select id="sectionFilter"></select>
+      </label>
+      <label>
+        Année
+        <select id="yearFilter"></select>
+      </label>
+      <label class="grow">
+        Recherche
+        <input id="searchInput" type="search" placeholder="Ex. plasmocytes, tacrolimus, EBV..." />
+      </label>
+      <button id="shuffleBtn" type="button">Mélanger</button>
+      <button id="resetBtn" type="button" class="secondary">Réinitialiser</button>
+    </section>
+
+    <section class="actions">
+      <button id="showAllBtn" type="button">Afficher le corrigé</button>
+      <button id="hideAllBtn" type="button" class="secondary">Masquer le corrigé</button>
+      <button id="wrongOnlyBtn" type="button" class="secondary">Questions ratées</button>
+      <button id="allQuestionsBtn" type="button" class="secondary">Toutes les questions</button>
+    </section>
+
+    <section id="quiz" class="quiz" aria-live="polite"></section>
+  </main>
+
+  <footer>
+    <p>Site statique compatible GitHub Pages. Les réponses sont stockées localement dans le navigateur.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
